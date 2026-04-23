@@ -2,7 +2,7 @@
 #include <string>
 using namespace std;
 
-class node
+class Node
 {
 public:
     int noMhs;
@@ -28,5 +28,20 @@ public :
         Node *nodeBaru = new Node;
         nodeBaru->noMhs = nim;
     }
+
+    if (START == NULL || START->noMhs >= nodeBaru->noMhs)
+        {
+            if (START != NULL && START->noMhs == nodeBaru->noMhs)
+            {
+                cout << "\nDuplikasi noMhs tidak diijinkan\n";
+                return;
+            }
+        
+            nodeBaru->next = START;
+            START = nodeBaru;   
+            return;
+        }
+
+
 }
 
